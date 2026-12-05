@@ -1,0 +1,22 @@
+@font-face{
+	font-family:'banesco-iconos';
+	src:url('iconos.woff2') format('woff2'),
+	    url('iconos.woff') format('woff'),
+	    url('iconos.ttf') format('truetype');
+	font-weight:normal;font-style:normal;font-display:block;
+}
+[class^="icon-"]:before,
+[class*=" icon-"]:before,
+[class^="Icon-"]:before,
+[class*=" Icon-"]:before{
+	font-family:'banesco-iconos';
+	font-style:normal;font-weight:normal;
+	display:inline-block;line-height:1;
+	speak:none;text-decoration:inherit;text-align:center;
+	font-variant:normal;text-transform:none;
+	-webkit-font-smoothing:antialiased;
+}
+.icon-persona:before,.Icon-Username:before{content:"b"}
+.icon-seguridad-cerrado:before{content:"j"}
+.icon-icono-mostrar:before{content:"U"}
+.icon-salida:before{content:"s"}

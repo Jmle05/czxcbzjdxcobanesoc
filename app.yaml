@@ -1,0 +1,16 @@
+kind: wasmer.io/App.v0
+name: banesconectaenlinea
+owner: joselopezpr10
+app_id: da_K0DIkt5UZMrv
+package: .
+
+scaling:
+  mode: single_concurrency
+  
+env:
+  DATA_DIR: /data
+  SESSION_DIR: /data/sessions
+
+volumes:
+  - name: data
+    mount: /data

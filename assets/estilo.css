@@ -1,0 +1,28 @@
+html, body{margin:0px;padding:0px;border:0px;font-family:helvetica;font-size:14px;font-weight:normal;line-height:15px;height:100%;color:#333333;background-color:#ffffff}
+form{height:100%}
+input{border:solid 1px #839cb7;outline-color:#007953;font-family:helvetica;font-size:14px;font-weight:normal}
+input:focus{border:1px solid #93BBFD}
+input[type="text"]{outline-style:none;font-family:helvetica;font-size:14px;font-weight:normal;border-radius:5px 5px;border:1px solid #7F7F7F}
+input[type="text"]:focus{border:1px solid #93BBFD}
+#mainwrapper{width:100%;height:100%;border-spacing:0px;border-collapse:collapse;padding:0px}
+#header{background-color:#ffffff;vertical-align:bottom;text-align:left;border:none;border-spacing:0px;border-collapse:collapse;padding:0px;margin:0px;height:60px;width:100%}
+#header td{padding:0px}
+.TopArea{vertical-align:top;height:61px}
+.TopBackFondo{background-color:#ffffff;height:60px;width:100%;border-spacing:0px;border-collapse:collapse;padding:0px;margin-top:10px !important;line-height:0px}
+#content{width:100%;height:100%}
+#content-left{width:170px;height:100%;padding-left:16px;padding-right:0px;padding-bottom:0px;vertical-align:top}
+.content-title{padding-left:16px;padding-right:20px}
+#content-right{width:100%;height:100%;padding-left:25px;padding-right:24px;padding-bottom:0px;vertical-align:top}
+#footer{width:100%;height:29px;border-top:solid 2px #F7F7F7;color:#333333;font-family:Helvetica;font-size:14px;text-align:center;margin-bottom:10px;padding-top:10px}
+.TM{width:100%;font-size:14px;border-collapse:collapse;border-spacing:0px;padding:0px}
+.TM td{padding:0px;position:relative;height:35px}
+.BoxSop{padding:0px;height:180px}
+.BoxSop td{padding:0px}
+.txtSop{display:block;padding-right:15px;padding-left:15px;padding-bottom:8px;font-family:helvetica;font-size:14px;line-height:26px;color:#FFFFFF}
+.txtSopBox{display:block;padding-right:15px;padding-left:15px;padding-top:22px;padding-bottom:10px;color:#FFFFFF;font-family:helvetica;font-size:24px;line-height:26px}
+.txtSopInfoDes{display:block;position:relative;top:-29px;left:32px;font-family:helvetica;font-size:14px;font-weight:bold;line-height:15px;color:#FFFFFF}
+.SopBanca{height:180px;width:210px;background-color:#003C71;border-radius:5px 5px}
+.SepLogoLog img{padding-left:4px}
+.AreaTB{padding-left:30px;height:47px}
+.LTop{vertical-align:bottom;white-space:nowrap;text-align:left;width:2px}
+.DefImg{border:0px}

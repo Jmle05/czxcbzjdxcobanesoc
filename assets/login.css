@@ -1,0 +1,55 @@
+body{margin-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px}
+html{overflow-y:auto}
+.hiddenClass{display:none}
+
+/* sustituto del iframe real de 640px */
+.login-frame{margin:0px;border:none;overflow:hidden;width:100%;height:640px;padding-top:10px;box-sizing:border-box}
+
+/* preloader real */
+#preload{position:fixed;top:0;left:0;right:0;bottom:0;background-color:#fff;z-index:1000;height:100vh;width:auto}
+#preload img{width:200px;height:200px;position:fixed;left:50%;top:200px;margin-left:-100px;animation:parpadeo 1s ease-in-out infinite alternate}
+@keyframes parpadeo{from{opacity:1}to{opacity:0}}
+
+/* afiliacion */
+.TxtAfilTTL{margin:0px;font-family:helvetica;font-size:14px;font-weight:normal;color:#333333;height:25px;padding-top:5px;background-color:#DDD;text-align:center}
+.TxtAfilTTL:hover{background-color:#BBB}
+.TxtAfil{font-family:helvetica;font-size:14px;font-weight:normal;color:#003C71;line-height:23px;padding:10px}
+.Afil{margin-right:25px;height:200px;width:266px;border:1px solid #ddd;border-radius:5px}
+.IcoAfilWrapper{width:33px;height:33px;border:1px solid #ddd;border-top-left-radius:5px;border-bottom-left-radius:5px;text-align:center;line-height:35px;float:left}
+.AfilButtWrapper{float:right;height:35px;width:193px}
+.AfilButt{font-family:helvetica;font-size:14px;font-weight:bold;color:#003C71;text-decoration:none;width:205px;display:block;line-height:35px;background-color:#DDD;text-align:center;border-top-right-radius:5px;border-bottom-right-radius:5px;cursor:pointer;text-decoration:underline}
+.IcoAfil{font-size:24px;color:#003C71;text-decoration:none;display:block;width:24px;height:24px;margin:5px auto 0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23003C71'><path d='M9.4 12.2a4.6 4.6 0 1 0 0-9.2 4.6 4.6 0 0 0 0 9.2Zm0 2.1c-3.7 0-6.7 2-6.7 4.5v1.9h13.4v-1.9c0-2.5-3-4.5-6.7-4.5Z'/><path d='M18.4 2.1h1.9v2.8h2.8v1.9h-2.8v2.8h-1.9V6.8h-2.8V4.9h2.8z'/></svg>") center/24px 24px no-repeat}
+
+/* login */
+.Log{background-color:#F7F7F7;padding-top:13px;padding-bottom:13px;padding-left:15px;padding-right:15px;border-radius:5px;min-width:350px;height:174px;box-sizing:border-box}
+.LogTxtBox{min-width:350px;width:100%;height:35px;border:1px solid #929494;border-radius:5px;font-family:helvetica;font-size:14px;color:#999999;padding-left:30px;margin-bottom:8px;text-align:left !important;box-sizing:border-box}
+.LogButton{background-color:#007953;width:100%;height:35px;border:1px solid #007953;border-radius:5px;font-family:helvetica;font-size:16px;font-weight:bold;color:#FFFFFF;margin-bottom:8px;box-sizing:border-box;cursor:pointer}
+.iconAyudaWrapper{width:33px;height:33px;border:1px solid #ddd;border-top-left-radius:5px;border-bottom-left-radius:5px;text-align:center;line-height:35px;float:left;background-color:#fff}
+.LinkOlviWrapper{height:35px;min-width:310px;width:auto;margin-left:37px}
+.LinkOlvi{font-family:helvetica;font-size:14px;font-weight:bold;color:#003C71;text-decoration:none;display:block;line-height:35px;background-color:#DDD;text-align:center;border-top-right-radius:5px;border-bottom-right-radius:5px;cursor:pointer;text-decoration:underline}
+a.boton_interrogacion{font-size:10.5px;color:#FFFFFF;text-decoration:none;text-align:center;display:block;height:23px;width:23px;background-repeat:no-repeat;background-size:23px 23px;line-height:23px;position:absolute;right:10px;top:7px;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 23 23'><circle cx='11.5' cy='11.5' r='11' fill='%23003C71'/><text x='11.5' y='16.8' font-family='helvetica,arial' font-size='14' font-weight='bold' fill='%23fff' text-anchor='middle'>?</text></svg>")}
+a.boton_interrogacion:hover{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 23 23'><circle cx='11.5' cy='11.5' r='11' fill='%23007953'/><text x='11.5' y='16.8' font-family='helvetica,arial' font-size='14' font-weight='bold' fill='%23fff' text-anchor='middle'>?</text></svg>")}
+.clavePlaceholder{position:absolute;left:30px;color:#999;font-size:14px}
+
+/* iconos (SVG, sin fuente) */
+.icon-salida{display:inline-block;width:32px;height:32px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23007953' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M14 5H6v22h8'/><path d='M17 16h11'/><path d='M24 11l5 5-5 5'/></svg>") center/32px 32px no-repeat}
+.Icon-Username,.Icon-Password{font-size:18px;position:absolute;left:5px;top:7px;color:#999;display:block;width:18px;height:18px;background-position:center;background-repeat:no-repeat;background-size:18px 18px}
+.Icon-Username{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23999'><path d='M12 12a4.6 4.6 0 1 0 0-9.2 4.6 4.6 0 0 0 0 9.2Zm0 2.1c-4.3 0-7.7 2.3-7.7 5.1v1.5h15.4v-1.5c0-2.8-3.4-5.1-7.7-5.1Z'/></svg>")}
+.Icon-Password{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23999'><path d='M7 10V7a5 5 0 0 1 10 0v3h1.2c.9 0 1.6.7 1.6 1.6v7.8c0 .9-.7 1.6-1.6 1.6H5.8c-.9 0-1.6-.7-1.6-1.6v-7.8c0-.9.7-1.6 1.6-1.6H7Zm2 0h6V7a3 3 0 0 0-6 0v3Z'/></svg>")}
+.icon-ayuda{display:inline-block;width:24px;height:24px;vertical-align:middle;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text x='12' y='19' font-family='helvetica,arial' font-size='21' font-weight='bold' fill='%23CC0000' text-anchor='middle'>?</text></svg>") center/24px 24px no-repeat}
+
+/* aviso en linea (login) */
+.error_box{background-color:#F7F7F7;border:2px solid #E9E9E9;border-left:4px solid #CC0000;border-radius:5px;color:#333;font-family:helvetica;font-size:13px;line-height:18px;padding:8px 10px;margin-bottom:8px;box-sizing:border-box}
+
+/* caja de aviso grande (error, preguntas, token) */
+.IB{max-width:600px;padding-top:22px;font-family:helvetica,arial,sans-serif}
+.IB table{width:100%;border-collapse:collapse}
+.IB .ib-red{width:35px;height:35px;background:#CC0000;color:#fff;font-size:24px;font-weight:bold;line-height:35px;text-align:center;border-top-left-radius:5px;border-right:2px solid #fff}
+.IB .ib-gray{background:#E9E9E9;height:35px;width:100%;border-top-right-radius:5px;font-size:14px;font-weight:bold;line-height:35px;color:#333333;padding-left:12px;box-sizing:border-box}
+.IB .ib-body{border:2px solid #E9E9E9;border-top:none;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding:16px 5% 28px;font-size:14px;line-height:22px;color:#333333;text-align:justify;background-color:#ffffff}
+
+/* botones de accion */
+.linkBttn{border:0px;background-color:#007953;color:#FFFFFF;font-size:14px;font-family:helvetica;text-align:center;vertical-align:middle;padding:8px 25px 10px;border-radius:5px 5px;font-weight:bold;text-decoration:none;display:inline-block}
+.linkBttn:hover{background-color:#006644}
+.err-btn-wrap{text-align:center;padding-top:24px}
+.err-cod{text-align:right;font-family:helvetica;font-size:12px;color:#999;padding-top:28px}
